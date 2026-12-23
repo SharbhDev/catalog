@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/sharbh-ste100-smoke",
+  "brand": "sharbh",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for ASD-STE100 Issue 9 bounds and zero-TLS srx boundaries.",
+  "cases": [
+    {
+      "id": "ste100-procedural-word-cap",
+      "rule": "procedural_max_words <= 20",
+      "sample": "Run cargo xtask docs check before each commit.",
+      "expected": "pass"
+    },
+    {
+      "id": "ste100-descriptive-word-cap",
+      "rule": "descriptive_max_words <= 25",
+      "sample": "Sharbh Hub publishes static signed catalog snapshots with zero JavaScript.",
+      "expected": "pass"
+    },
+    {
+      "id": "srx-zero-tls-boundary",
+      "rule": "no_tls_or_http_crates_in_srx",
+      "forbidden_crates": ["reqwest", "hyper", "rustls", "tokio-rustls", "native-tls", "openssl"],
+      "expected": "pass"
+    }
+  ]
+}

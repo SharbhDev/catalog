@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/shulni-c11-smoke",
+  "brand": "shulni",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for Shulni Track B strict ISO C11 code generation under ADR-0009.",
+  "cases": [
+    {
+      "id": "shulni-c11-flags",
+      "rule": "required_compiler_flags",
+      "flags": ["-std=c11", "-pedantic-errors", "-Werror"],
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-track-isolation",
+      "rule": "zero_track_a_dependency_on_track_b",
+      "expected": "pass"
+    }
+  ]
+}

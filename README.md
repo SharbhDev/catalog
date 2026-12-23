@@ -39,6 +39,9 @@ Do not commit private Ed25519 signing keys to Git.
 | `skills/prangri-display-ir` | `skill` | `skills-1` | [skills/prangri-display-ir.md](skills/prangri-display-ir.md) |
 | `policies-cedar/airgap-default` | `cedar_policy_pack` | `policies-1` | [policies-cedar/airgap-default.cedar](policies-cedar/airgap-default.cedar) |
 | `policies-cedar/enterprise-mdm` | `cedar_policy_pack` | `policies-1` | [policies-cedar/enterprise-mdm.cedar](policies-cedar/enterprise-mdm.cedar) |
+| `evals-smoke/sharbh-ste100-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/sharbh-ste100-smoke.json](evals-smoke/sharbh-ste100-smoke.json) |
+| `evals-smoke/shulni-c11-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/shulni-c11-smoke.json](evals-smoke/shulni-c11-smoke.json) |
+| `evals-smoke/prangri-ir-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/prangri-ir-smoke.json](evals-smoke/prangri-ir-smoke.json) |
 
 ## Key Isolation
 
@@ -48,6 +51,7 @@ Each artifact class uses a separate `TUF` Targets delegation key:
 * `themes-1`: Signs `theme` manifests only.
 * `skills-1`: Signs `skill` manifests only.
 * `policies-1`: Signs `cedar_policy_pack` manifests only.
+* `evals-1`: Signs public `eval_smoke_suite` manifests only (zero blind holdouts).
 
 ## Local Verification with `srx-hub`
 
@@ -55,9 +59,10 @@ Generate ephemeral test keys, publish a signed static snapshot, and verify all m
 
 ```text
 mkdir -p ./keys && chmod 700 ./keys
-for k in root-1 themes-1 skills-1 policies-1; do
+for k in root-1 themes-1 skills-1 policies-1 evals-1; do
   srx-hub keygen --keys-dir ./keys --key-id "$k"
 done
+srx-hub catalog-check --catalog ./catalog.json --artifacts-dir .
 srx-hub publish --catalog ./catalog.json --keys-dir ./keys --out ./dist --now-utc 1800000000
 srx-hub verify --snapshot ./dist/snapshot.json --root ./dist/root.json --shards-dir ./dist/shards
 rm -rf ./keys ./dist

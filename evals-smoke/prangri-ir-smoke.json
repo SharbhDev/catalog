@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/prangri-ir-smoke",
+  "brand": "prangri",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for Prangri Display-IR zero-JS static hygiene and WCAG contrast floors.",
+  "cases": [
+    {
+      "id": "prangri-zero-js-static",
+      "rule": "forbid_js_wasm_inline_style_and_search_input",
+      "csp_required": ["default-src 'none'", "connect-src 'none'"],
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-wcag-contrast-floor",
+      "rule": "focus_ring_min_contrast >= 3.0",
+      "text_min_contrast": 4.5,
+      "expected": "pass"
+    }
+  ]
+}

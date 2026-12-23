@@ -46,29 +46,11 @@ jobs:
       - name: Build srx-hub release binary
         run: cargo build --manifest-path _hub/Cargo.toml --release --locked --bin srx-hub
 
-      - name: Verify artifact digests and byte sizes match catalog files
+      - name: Verify catalogs and artifact digests with srx-hub catalog-check
         run: |
           set -eu
           for cat_file in catalog.json shulni.json prangri.json; do
-            echo "Checking ${cat_file}"
-            test -f "$cat_file"
-            jq -r '.manifests[] | [.id, .class, .sha256, (.byte_size | tostring)] | @tsv' "$cat_file" | while IFS="$(printf '\t')" read -r id class want_sha want_bytes; do
-              case "$class" in
-                theme) ext=".toml" ;;
-                skill) ext=".md" ;;
-                cedar_policy_pack) ext=".cedar" ;;
-                *) echo "Unsupported class: $class" >&2; exit 1 ;;
-              esac
-              path="${id}${ext}"
-              test -f "$path"
-              got_bytes="$(wc -c < "$path" | tr -d ' ')"
-              got_sha="$(sha256sum "$path" | awk '{print $1}')"
-              if [ "$got_bytes" != "$want_bytes" ] || [ "$got_sha" != "$want_sha" ]; then
-                echo "Mismatch for ${cat_file} -> ${path}: got bytes=${got_bytes} sha=${got_sha}, want bytes=${want_bytes} sha=${want_sha}" >&2
-                exit 1
-              fi
-              echo "OK: ${cat_file} -> ${path} (${got_bytes} bytes)"
-            done
+            ./_hub/target/release/srx-hub catalog-check --catalog "./${cat_file}" --artifacts-dir .
           done
 
       - name: Publish and verify snapshots for all 6 Trinity origins
@@ -79,16 +61,16 @@ jobs:
           rm -rf "$KEYS_DIR" "$DIST_DIR"
           mkdir -p "$KEYS_DIR"
           chmod 700 "$KEYS_DIR"
-          for key_id in root-1 themes-1 skills-1 policies-1; do
+          for key_id in root-1 themes-1 skills-1 policies-1 evals-1; do
             ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
           done
           for entry in \
-            "sharbh:catalog.json:hub:13:3" \
-            "sharbh:catalog.json:market:13:3" \
-            "shulni:shulni.json:hub:3:3" \
-            "shulni:shulni.json:market:3:3" \
-            "prangri:prangri.json:hub:3:3" \
-            "prangri:prangri.json:market:3:3"; do
+            "sharbh:catalog.json:hub:14:4" \
+            "sharbh:catalog.json:market:14:4" \
+            "shulni:shulni.json:hub:4:4" \
+            "shulni:shulni.json:market:4:4" \
+            "prangri:prangri.json:hub:4:4" \
+            "prangri:prangri.json:market:4:4"; do
             IFS=':' read -r brand cat_file mode want_manifests want_shards <<EOF
           $entry
           EOF

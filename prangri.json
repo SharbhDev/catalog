@@ -18,6 +18,10 @@
     "cedar_policy_pack": {
       "threshold": 1,
       "key_ids": ["policies-1"]
+    },
+    "eval_smoke_suite": {
+      "threshold": 1,
+      "key_ids": ["evals-1"]
     }
   },
   "tap_id": "prangri",
@@ -35,6 +39,11 @@
     {
       "id": "policies-cedar/airgap-default",
       "summary": "Fail-closed Cedar policy pack for AirgapLocal egress and unsigned executable blocks.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/prangri-ir-smoke",
+      "summary": "Public smoke checks for Prangri Display-IR zero-JS static hygiene and contrast floors.",
       "status": "active"
     }
   ],
@@ -107,6 +116,31 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/prangri-ir-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "cd48ce50dbdf8f00ee29c61be651f8bf5b653dc80e5e489420aa1be08a66d66c",
+      "byte_size": 651,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/evals-smoke/prangri-ir-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-ir-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
