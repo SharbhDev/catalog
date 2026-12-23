@@ -83,8 +83,8 @@ jobs:
             ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
           done
           for entry in \
-            "sharbh:catalog.json:hub:7:3" \
-            "sharbh:catalog.json:market:7:3" \
+            "sharbh:catalog.json:hub:13:3" \
+            "sharbh:catalog.json:market:13:3" \
             "shulni:shulni.json:hub:3:3" \
             "shulni:shulni.json:market:3:3" \
             "prangri:prangri.json:hub:3:3" \

@@ -25,6 +25,12 @@ Do not commit private Ed25519 signing keys to Git.
 | `themes/sharbh` | `theme` | `themes-1` | [themes/sharbh.toml](themes/sharbh.toml) |
 | `themes/aranya` | `theme` | `themes-1` | [themes/aranya.toml](themes/aranya.toml) |
 | `themes/contrast` | `theme` | `themes-1` | [themes/contrast.toml](themes/contrast.toml) |
+| `themes/nalanda` | `theme` | `themes-1` | [themes/nalanda.toml](themes/nalanda.toml) |
+| `themes/patra` | `theme` | `themes-1` | [themes/patra.toml](themes/patra.toml) |
+| `themes/sandhya` | `theme` | `themes-1` | [themes/sandhya.toml](themes/sandhya.toml) |
+| `themes/shunya` | `theme` | `themes-1` | [themes/shunya.toml](themes/shunya.toml) |
+| `themes/sutra` | `theme` | `themes-1` | [themes/sutra.toml](themes/sutra.toml) |
+| `themes/yantra` | `theme` | `themes-1` | [themes/yantra.toml](themes/yantra.toml) |
 | `themes/shulni` | `theme` | `themes-1` | [themes/shulni.toml](themes/shulni.toml) |
 | `themes/prangri` | `theme` | `themes-1` | [themes/prangri.toml](themes/prangri.toml) |
 | `skills/ste100-check` | `skill` | `skills-1` | [skills/ste100-check.md](skills/ste100-check.md) |

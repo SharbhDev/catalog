@@ -38,6 +38,36 @@
       "status": "active"
     },
     {
+      "id": "themes/nalanda",
+      "summary": "Nalanda archival Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/patra",
+      "summary": "Patra leaf-paper Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/sandhya",
+      "summary": "Sandhya dusk-toned Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/shunya",
+      "summary": "Shunya minimalist Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/sutra",
+      "summary": "Sutra compact editorial Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/yantra",
+      "summary": "Yantra precision-grid Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
       "id": "skills/ste100-check",
       "summary": "ASD-STE100 Issue 9 technical writing review checklist.",
       "status": "active"
@@ -127,6 +157,156 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/contrast.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/nalanda",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "b77fe4492cc8dc03057624b712115f34f2ff230432e46d85cb40a67ad2f47a55",
+      "byte_size": 5576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/nalanda.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/nalanda.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/patra",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "b28a56c3ab5dfc6d22b1236fdc2522e1032c9ab9a60ad05e982c30a7169ade9d",
+      "byte_size": 5550,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/patra.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/patra.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/sandhya",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "c542749fb476637d61edbd4933b8bb6fcc6b7b32835842ee79bf8da6ead32535",
+      "byte_size": 5576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/sandhya.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/sandhya.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/shunya",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "8874a2feaddc90400913db44bfa9aaaca0cade9a4b6ac9c75384dce88068db84",
+      "byte_size": 5588,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/shunya.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shunya.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/sutra",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "1fba74bea73d8f02b65e314fcace67fb21be9ea85cc5c8db8aa482f73794a0df",
+      "byte_size": 5550,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/sutra.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/sutra.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/yantra",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "ed179b59c013414e4251c72b6165562137a1e1023344f63c08824afba44cf16f",
+      "byte_size": 5563,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/yantra.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/yantra.toml",
           "commit_oid": null,
           "provider": "github"
         }
