@@ -61,16 +61,16 @@ jobs:
           rm -rf "$KEYS_DIR" "$DIST_DIR"
           mkdir -p "$KEYS_DIR"
           chmod 700 "$KEYS_DIR"
-          for key_id in root-1 themes-1 skills-1 policies-1; do
+          for key_id in root-1 themes-1 skills-1 policies-1 evals-1; do
             ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
           done
           for entry in \
-            "sharbh:catalog.json:hub:13:3" \
-            "sharbh:catalog.json:market:13:3" \
-            "shulni:shulni.json:hub:3:3" \
-            "shulni:shulni.json:market:3:3" \
-            "prangri:prangri.json:hub:3:3" \
-            "prangri:prangri.json:market:3:3"; do
+            "sharbh:catalog.json:hub:19:4" \
+            "sharbh:catalog.json:market:19:4" \
+            "shulni:shulni.json:hub:10:4" \
+            "shulni:shulni.json:market:10:4" \
+            "prangri:prangri.json:hub:10:4" \
+            "prangri:prangri.json:market:10:4"; do
             IFS=':' read -r brand cat_file mode want_manifests want_shards <<EOF
           $entry
           EOF
@@ -85,3 +85,25 @@ jobs:
       - name: Cleanup ephemeral keys
         if: always()
         run: rm -rf "$RUNNER_TEMP/keys" "$RUNNER_TEMP/dist"
+
+  notify-hub:
+    runs-on: ubuntu-latest
+    needs: [reuse-lint, verify-catalog]
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    steps:
+      - name: Dispatch catalog-updated event to SharbhDev/hub
+        env:
+          HUB_DISPATCH_TOKEN: ${{ secrets.HUB_DISPATCH_TOKEN }}
+          CATALOG_SHA: ${{ github.sha }}
+        run: |
+          set -eu
+          if [ -z "${HUB_DISPATCH_TOKEN:-}" ]; then
+            echo "::notice::HUB_DISPATCH_TOKEN is not set; SharbhDev/hub syncs on its 6-hour schedule."
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${HUB_DISPATCH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/SharbhDev/hub/dispatches" \
+            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"catalog_sha\":\"${CATALOG_SHA}\"}}"

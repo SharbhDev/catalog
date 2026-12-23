@@ -18,6 +18,10 @@
     "cedar_policy_pack": {
       "threshold": 1,
       "key_ids": ["policies-1"]
+    },
+    "eval_smoke_suite": {
+      "threshold": 1,
+      "key_ids": ["evals-1"]
     }
   },
   "tap_id": "shulni",
@@ -28,13 +32,48 @@
       "status": "active"
     },
     {
+      "id": "themes/contrast",
+      "summary": "High-contrast accessible dark and light theme pair.",
+      "status": "active"
+    },
+    {
+      "id": "themes/shunya",
+      "summary": "Shunya minimalist OLED/E-Ink dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
       "id": "skills/shulni-c11-audit",
       "summary": "Shulni Track B ISO C11 code generation audit checklist under ADR-0009.",
       "status": "active"
     },
     {
+      "id": "skills/shulni-effect-audit",
+      "summary": "Shulni algebraic effect, linear arena, and capability-boundary audit checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/shulni-wasi-sandbox",
+      "summary": "Shulni WASI 0.3 deterministic component build, fuel cap, and sandbox checklist.",
+      "status": "active"
+    },
+    {
       "id": "policies-cedar/airgap-default",
       "summary": "Fail-closed Cedar policy pack for AirgapLocal egress and unsigned executable blocks.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/strict-wasm-sandbox",
+      "summary": "Fail-closed Cedar policy pack capping WASI 0.3 memory, fuel, and workspace writes.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/signed-only-ci",
+      "summary": "Fail-closed Cedar policy pack requiring SignedManifest, SSH signatures, and DCO trailers.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/shulni-c11-smoke",
+      "summary": "Public smoke checks for Shulni Track B strict ISO C11 flags and track isolation.",
       "status": "active"
     }
   ],
@@ -107,6 +146,181 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/shulni-c11-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "dd80ef64a96934693c1d5a6f8a9dea81e38598491f99cd63b72ca37c72fa60ba",
+      "byte_size": 576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/evals-smoke/shulni-c11-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-c11-smoke.json",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/contrast",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "b3c2b6fb035906daad9ac44a2c849d6b2edbfcad89b1a12c81cf975a9baeb914",
+      "byte_size": 5512,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/themes/contrast.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/contrast.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/shunya",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "8874a2feaddc90400913db44bfa9aaaca0cade9a4b6ac9c75384dce88068db84",
+      "byte_size": 5588,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/themes/shunya.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shunya.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/shulni-effect-audit",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "ea8f7f3d10cd68be352c1890a9ac84e0d29265364cc324ec6df1099ad66c7f9b",
+      "byte_size": 708,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/shulni-effect-audit.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-effect-audit.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/shulni-wasi-sandbox",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "8bbc8861788920efba83683fb0ba32e8a6c6b2e32cac32021917624c5716bc99",
+      "byte_size": 753,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/shulni-wasi-sandbox.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-wasi-sandbox.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/strict-wasm-sandbox",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "6e36af643e65963d44801e6511c887a0598313aed8ae39d0ea7ed9b935401386",
+      "byte_size": 748,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/strict-wasm-sandbox.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/strict-wasm-sandbox.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/signed-only-ci",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "6d0c338708f4794d2cf02bdc4280b9170dbf613572fe3ca5112584f74f1fe784",
+      "byte_size": 575,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/signed-only-ci.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/signed-only-ci.cedar",
           "commit_oid": null,
           "provider": "github"
         }
