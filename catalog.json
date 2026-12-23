@@ -18,10 +18,6 @@
     "cedar_policy_pack": {
       "threshold": 1,
       "key_ids": ["policies-1"]
-    },
-    "eval_smoke_suite": {
-      "threshold": 1,
-      "key_ids": ["evals-1"]
     }
   },
   "tap_id": "hub",
@@ -89,11 +85,6 @@
     {
       "id": "policies-cedar/enterprise-mdm",
       "summary": "Enterprise MDM Cedar policy pack blocking UserPinned weights and enforcing SignedManifest.",
-      "status": "active"
-    },
-    {
-      "id": "evals-smoke/sharbh-ste100-smoke",
-      "summary": "Public smoke checks for ASD-STE100 Issue 9 bounds and zero-TLS srx boundaries.",
       "status": "active"
     }
   ],
@@ -416,31 +407,6 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/enterprise-mdm.cedar",
-          "commit_oid": null,
-          "provider": "github"
-        }
-      ],
-      "canonical_chat_template": null,
-      "is_blind_holdout": false
-    },
-    {
-      "schema_version": 1,
-      "id": "evals-smoke/sharbh-ste100-smoke",
-      "class": "eval_smoke_suite",
-      "version": "0.0.1",
-      "license_spdx": "Apache-2.0",
-      "sha256": "b767f55a5c52d71d2a784047d32dcd0175d30140995c95adadcb74623afb8d02",
-      "byte_size": 903,
-      "chunk_size": 0,
-      "chunk_sha256s": [],
-      "mirrors": [
-        {
-          "url": "https://hub.sharbh.dev/objects/evals-smoke/sharbh-ste100-smoke.json",
-          "commit_oid": null,
-          "provider": "r2"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/sharbh-ste100-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

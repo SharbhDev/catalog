@@ -18,10 +18,6 @@
     "cedar_policy_pack": {
       "threshold": 1,
       "key_ids": ["policies-1"]
-    },
-    "eval_smoke_suite": {
-      "threshold": 1,
-      "key_ids": ["evals-1"]
     }
   },
   "tap_id": "shulni",
@@ -39,11 +35,6 @@
     {
       "id": "policies-cedar/airgap-default",
       "summary": "Fail-closed Cedar policy pack for AirgapLocal egress and unsigned executable blocks.",
-      "status": "active"
-    },
-    {
-      "id": "evals-smoke/shulni-c11-smoke",
-      "summary": "Public smoke checks for Shulni Track B strict ISO C11 flags and track isolation.",
       "status": "active"
     }
   ],
@@ -116,31 +107,6 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
-          "commit_oid": null,
-          "provider": "github"
-        }
-      ],
-      "canonical_chat_template": null,
-      "is_blind_holdout": false
-    },
-    {
-      "schema_version": 1,
-      "id": "evals-smoke/shulni-c11-smoke",
-      "class": "eval_smoke_suite",
-      "version": "0.0.1",
-      "license_spdx": "Apache-2.0",
-      "sha256": "dd80ef64a96934693c1d5a6f8a9dea81e38598491f99cd63b72ca37c72fa60ba",
-      "byte_size": 576,
-      "chunk_size": 0,
-      "chunk_sha256s": [],
-      "mirrors": [
-        {
-          "url": "https://hub.shulni.dev/objects/evals-smoke/shulni-c11-smoke.json",
-          "commit_oid": null,
-          "provider": "r2"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-c11-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

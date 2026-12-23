@@ -61,16 +61,16 @@ jobs:
           rm -rf "$KEYS_DIR" "$DIST_DIR"
           mkdir -p "$KEYS_DIR"
           chmod 700 "$KEYS_DIR"
-          for key_id in root-1 themes-1 skills-1 policies-1 evals-1; do
+          for key_id in root-1 themes-1 skills-1 policies-1; do
             ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
           done
           for entry in \
-            "sharbh:catalog.json:hub:14:4" \
-            "sharbh:catalog.json:market:14:4" \
-            "shulni:shulni.json:hub:4:4" \
-            "shulni:shulni.json:market:4:4" \
-            "prangri:prangri.json:hub:4:4" \
-            "prangri:prangri.json:market:4:4"; do
+            "sharbh:catalog.json:hub:13:3" \
+            "sharbh:catalog.json:market:13:3" \
+            "shulni:shulni.json:hub:3:3" \
+            "shulni:shulni.json:market:3:3" \
+            "prangri:prangri.json:hub:3:3" \
+            "prangri:prangri.json:market:3:3"; do
             IFS=':' read -r brand cat_file mode want_manifests want_shards <<EOF
           $entry
           EOF

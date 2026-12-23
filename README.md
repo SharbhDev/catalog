@@ -51,7 +51,10 @@ Each artifact class uses a separate `TUF` Targets delegation key:
 * `themes-1`: Signs `theme` manifests only.
 * `skills-1`: Signs `skill` manifests only.
 * `policies-1`: Signs `cedar_policy_pack` manifests only.
-* `evals-1`: Signs public `eval_smoke_suite` manifests only (zero blind holdouts).
+* `evals-1` (staged): Signs public `eval_smoke_suite` manifests once added to `SRX_HUB_KEYS_JSON`.
+
+The three `evals-smoke/*.json` files remain staged in this repository.
+Add their `eval_smoke_suite` entries to `catalog.json`, `shulni.json`, and `prangri.json` after provisioning `evals-1` in `SharbhDev/hub`.
 
 ## Local Verification with `srx-hub`
 
