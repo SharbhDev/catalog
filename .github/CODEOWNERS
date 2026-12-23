@@ -1,0 +1,11 @@
+# Protected licensing, governance, CI, and catalog paths
+/LICENSE @sarvex
+/NOTICE @sarvex
+/DCO @sarvex
+/TRADEMARKS.md @sarvex
+/REUSE.toml @sarvex
+/catalog.json @sarvex
+/shulni.json @sarvex
+/prangri.json @sarvex
+/.github/workflows/ @sarvex
+* @sarvex
