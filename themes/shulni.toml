@@ -1,0 +1,250 @@
+# Sharbh theme file: shulni.toml (schema_version = 2, strict flat TOML 1.0 subset).
+# Shulni Right Wing canonical palette: Emerald Obsidian (dark) and Mint-Emerald Frost (light).
+
+[themes.shulni-dark]
+polarity = "dark"
+contrast_floor = 4.5
+graphics_floor = 3.0
+disabled_floor = 3.0
+focus_ring_floor = 3.0
+ink_max_l = 0.99
+
+[themes.shulni-dark.chrome]
+bg_canvas = "#08241A"
+bg_recessed = "#041811"
+bg_elevated = "#0F2F23"
+bg_overlay = "#173D2F"
+bg_hover = "#20503E"
+bg_hover_alpha = 0.35
+bg_selection = "#16543F"
+bg_selection_alpha = 0.45
+fg_primary = "#ECFDF5"
+fg_secondary = "#CBE3D9"
+fg_muted = "#9AB5AA"
+fg_inverse = "#08241A"
+fg_disabled = "#698278"
+border_subtle = "#648075"
+border_default = "#6E8E81"
+focus_ring = "#6EE7B7"
+focus_ring_outer = "#08241A"
+accent_primary = "#10B981"
+accent_on_primary = "#04110C"
+status_pass = "#4ADE80"
+status_warn = "#FDE68A"
+status_fail = "#F87171"
+status_info = "#5EEAD4"
+mermaid_bg = "#0F2F23"
+mermaid_fg = "#ECFDF5"
+mermaid_edge = "#6E8E81"
+mermaid_accent = "#34D399"
+
+[themes.shulni-dark.diff]
+add_bg = "#14532D"
+add_bg_alpha = 0.16
+add_fg = "#86EFAC"
+add_word_bg = "#166534"
+add_word_bg_alpha = 0.28
+add_gutter = "#4ADE80"
+del_bg = "#7F1D1D"
+del_bg_alpha = 0.16
+del_fg = "#FCA5A5"
+del_word_bg = "#991B1B"
+del_word_bg_alpha = 0.28
+del_gutter = "#F87171"
+change_bg = "#78350F"
+change_bg_alpha = 0.16
+change_fg = "#FDE68A"
+change_word_bg = "#92400E"
+change_word_bg_alpha = 0.28
+change_gutter = "#F59E0B"
+conflict_bg = "#4C1D95"
+conflict_bg_alpha = 0.2
+conflict_fg = "#DDD6FE"
+conflict_word_bg = "#5B21B6"
+conflict_word_bg_alpha = 0.3
+conflict_gutter = "#C4B5FD"
+hunk_bg = "#1E3A5F"
+hunk_bg_alpha = 0.16
+hunk_fg = "#7DD3FC"
+
+[themes.shulni-dark.ansi]
+color_0 = "#08241A"
+color_1 = "#F87171"
+color_2 = "#4ADE80"
+color_3 = "#FDE68A"
+color_4 = "#60A5FA"
+color_5 = "#C4B5FD"
+color_6 = "#38BDF8"
+color_7 = "#CBE3D9"
+color_8 = "#9AB5AA"
+color_9 = "#FCA5A5"
+color_10 = "#86EFAC"
+color_11 = "#FEF08A"
+color_12 = "#93C5FD"
+color_13 = "#DDD6FE"
+color_14 = "#7DD3FC"
+color_15 = "#ECFDF5"
+terminal_bg = "#08241A"
+terminal_fg = "#ECFDF5"
+cursor_bg = "#6EE7B7"
+cursor_fg = "#08241A"
+selection_bg = "#16543F"
+
+[themes.shulni-dark.syntax]
+keyword = "#34D399"
+keyword_control = "#6EE7B7"
+function = "#5EEAD4"
+function_builtin = "#2DD4BF"
+type = "#FDE68A"
+type_builtin = "#FCD34D"
+string = "#86EFAC"
+string_escape = "#4ADE80"
+number = "#FDBA74"
+constant = "#A7F3D0"
+comment = "#9AB5AA"
+comment_doc = "#CBE3D9"
+operator = "#D1FAE5"
+punctuation = "#9AB5AA"
+variable = "#ECFDF5"
+variable_parameter = "#FED7AA"
+property = "#7DD3FC"
+attribute = "#FDE68A"
+macro = "#10B981"
+tag = "#FCA5A5"
+
+[cvd_overlay.shulni-dark]
+status_pass = "#38BDF8"
+status_warn = "#FDE68A"
+status_fail = "#F87171"
+status_info = "#C4B5FD"
+diff_add_fg = "#38BDF8"
+diff_del_fg = "#F87171"
+diff_change_fg = "#FDE68A"
+diff_add_gutter = "#38BDF8"
+diff_del_gutter = "#F87171"
+diff_change_gutter = "#FDE68A"
+diff_add_bg = "#0C4A6E"
+
+[themes.shulni-light]
+polarity = "light"
+contrast_floor = 4.5
+graphics_floor = 3.0
+disabled_floor = 3.0
+focus_ring_floor = 3.0
+ink_max_l = 0.99
+
+[themes.shulni-light.chrome]
+bg_canvas = "#ECFDF5"
+bg_recessed = "#DDF7EB"
+bg_elevated = "#CEEFE0"
+bg_overlay = "#BCE5D2"
+bg_hover = "#A5D8C1"
+bg_hover_alpha = 0.35
+bg_selection = "#A7F3D0"
+bg_selection_alpha = 0.45
+fg_primary = "#062016"
+fg_secondary = "#1A382C"
+fg_muted = "#3B594D"
+fg_inverse = "#ECFDF5"
+fg_disabled = "#536E63"
+border_subtle = "#536E63"
+border_default = "#3E594E"
+focus_ring = "#065F46"
+focus_ring_outer = "#ECFDF5"
+accent_primary = "#065F46"
+accent_on_primary = "#FFFFFF"
+status_pass = "#14532D"
+status_warn = "#78350F"
+status_fail = "#991B1B"
+status_info = "#0D645E"
+mermaid_bg = "#CEEFE0"
+mermaid_fg = "#062016"
+mermaid_edge = "#3E594E"
+mermaid_accent = "#065F46"
+
+[themes.shulni-light.diff]
+add_bg = "#DCFCE7"
+add_bg_alpha = 0.16
+add_fg = "#052E16"
+add_word_bg = "#BBF7D0"
+add_word_bg_alpha = 0.28
+add_gutter = "#14532D"
+del_bg = "#FEE2E2"
+del_bg_alpha = 0.16
+del_fg = "#7F1D1D"
+del_word_bg = "#FECACA"
+del_word_bg_alpha = 0.28
+del_gutter = "#991B1B"
+change_bg = "#FEF3C7"
+change_bg_alpha = 0.16
+change_fg = "#451A03"
+change_word_bg = "#FDE68A"
+change_word_bg_alpha = 0.28
+change_gutter = "#78350F"
+conflict_bg = "#F3E8FF"
+conflict_bg_alpha = 0.2
+conflict_fg = "#3B0764"
+conflict_word_bg = "#E9D5FF"
+conflict_word_bg_alpha = 0.3
+conflict_gutter = "#5B21B6"
+hunk_bg = "#E0F2FE"
+hunk_bg_alpha = 0.16
+hunk_fg = "#0C4A6E"
+
+[themes.shulni-light.ansi]
+color_0 = "#062016"
+color_1 = "#991B1B"
+color_2 = "#14532D"
+color_3 = "#78350F"
+color_4 = "#075985"
+color_5 = "#5B21B6"
+color_6 = "#0E7490"
+color_7 = "#1A382C"
+color_8 = "#3B594D"
+color_9 = "#7F1D1D"
+color_10 = "#166534"
+color_11 = "#713F12"
+color_12 = "#0C4A6E"
+color_13 = "#4C1D95"
+color_14 = "#155E75"
+color_15 = "#062016"
+terminal_bg = "#ECFDF5"
+terminal_fg = "#062016"
+cursor_bg = "#062016"
+cursor_fg = "#ECFDF5"
+selection_bg = "#A7F3D0"
+
+[themes.shulni-light.syntax]
+keyword = "#065F46"
+keyword_control = "#054E37"
+function = "#0D645E"
+function_builtin = "#115E59"
+type = "#78350F"
+type_builtin = "#713F12"
+string = "#14532D"
+string_escape = "#052E16"
+number = "#9A3412"
+constant = "#065F46"
+comment = "#3B594D"
+comment_doc = "#1A382C"
+operator = "#062016"
+punctuation = "#3E594E"
+variable = "#062016"
+variable_parameter = "#7C2D12"
+property = "#075985"
+attribute = "#78350F"
+macro = "#065F46"
+tag = "#991B1B"
+
+[cvd_overlay.shulni-light]
+status_pass = "#075985"
+status_warn = "#78350F"
+status_fail = "#991B1B"
+status_info = "#5B21B6"
+diff_add_fg = "#0C4A6E"
+diff_del_fg = "#7F1D1D"
+diff_change_fg = "#451A03"
+diff_add_gutter = "#075985"
+diff_del_gutter = "#991B1B"
+diff_change_gutter = "#78350F"
+diff_add_bg = "#E0F2FE"

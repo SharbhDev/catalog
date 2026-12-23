@@ -7,8 +7,16 @@
 
 ## Overview
 
-`SharbhDev/catalog` stores the canonical `catalog.json` specification and first-party `Apache-2.0` artifacts for Sharbh Hub (`https://github.com/SharbhDev/hub`).
+`SharbhDev/catalog` stores canonical Trinity catalog files and first-party `Apache-2.0` artifacts for Sharbh Hub (`https://github.com/SharbhDev/hub`).
 Do not commit private Ed25519 signing keys to Git.
+
+## Trinity Catalog Files
+
+| Brand | File | Tap ID | Origin |
+| :--- | :--- | :--- | :--- |
+| Sharbh | [catalog.json](catalog.json) | `hub` | `https://hub.sharbh.dev/` and `https://market.sharbh.dev/` |
+| Shulni | [shulni.json](shulni.json) | `shulni` | `https://hub.shulni.dev/` and `https://market.shulni.dev/` |
+| Prangri | [prangri.json](prangri.json) | `prangri` | `https://hub.prangri.dev/` and `https://market.prangri.dev/` |
 
 ## Seeded Artifacts
 
@@ -17,8 +25,12 @@ Do not commit private Ed25519 signing keys to Git.
 | `themes/sharbh` | `theme` | `themes-1` | [themes/sharbh.toml](themes/sharbh.toml) |
 | `themes/aranya` | `theme` | `themes-1` | [themes/aranya.toml](themes/aranya.toml) |
 | `themes/contrast` | `theme` | `themes-1` | [themes/contrast.toml](themes/contrast.toml) |
+| `themes/shulni` | `theme` | `themes-1` | [themes/shulni.toml](themes/shulni.toml) |
+| `themes/prangri` | `theme` | `themes-1` | [themes/prangri.toml](themes/prangri.toml) |
 | `skills/ste100-check` | `skill` | `skills-1` | [skills/ste100-check.md](skills/ste100-check.md) |
 | `skills/atomic-worktree` | `skill` | `skills-1` | [skills/atomic-worktree.md](skills/atomic-worktree.md) |
+| `skills/shulni-c11-audit` | `skill` | `skills-1` | [skills/shulni-c11-audit.md](skills/shulni-c11-audit.md) |
+| `skills/prangri-display-ir` | `skill` | `skills-1` | [skills/prangri-display-ir.md](skills/prangri-display-ir.md) |
 | `policies-cedar/airgap-default` | `cedar_policy_pack` | `policies-1` | [policies-cedar/airgap-default.cedar](policies-cedar/airgap-default.cedar) |
 | `policies-cedar/enterprise-mdm` | `cedar_policy_pack` | `policies-1` | [policies-cedar/enterprise-mdm.cedar](policies-cedar/enterprise-mdm.cedar) |
 

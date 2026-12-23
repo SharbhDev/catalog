@@ -1,0 +1,118 @@
+{
+  "root_version": 1,
+  "snapshot_version": 1,
+  "timestamp_version": 1,
+  "revocation_epoch": 1,
+  "expires_utc_secs": 2000000000,
+  "root_threshold": 1,
+  "root_key_ids": ["root-1"],
+  "target_delegations": {
+    "theme": {
+      "threshold": 1,
+      "key_ids": ["themes-1"]
+    },
+    "skill": {
+      "threshold": 1,
+      "key_ids": ["skills-1"]
+    },
+    "cedar_policy_pack": {
+      "threshold": 1,
+      "key_ids": ["policies-1"]
+    }
+  },
+  "tap_id": "shulni",
+  "listings": [
+    {
+      "id": "themes/shulni",
+      "summary": "Canonical Shulni dark and light color theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "skills/shulni-c11-audit",
+      "summary": "Shulni Track B ISO C11 code generation audit checklist under ADR-0009.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/airgap-default",
+      "summary": "Fail-closed Cedar policy pack for AirgapLocal egress and unsigned executable blocks.",
+      "status": "active"
+    }
+  ],
+  "manifests": [
+    {
+      "schema_version": 1,
+      "id": "themes/shulni",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "2aca907ced04bd2ae1a2b8912874a8b900f984c6059ffd47cd24867808c9e9ff",
+      "byte_size": 5658,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/themes/shulni.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shulni.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/shulni-c11-audit",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "18fa602229d4a988ca9903892c39ab6e1dde8a3bf4264de7d69fc120f265df56",
+      "byte_size": 810,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/shulni-c11-audit.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-c11-audit.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/airgap-default",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "e11509363c78eb2c69ea2a8f6d53ebe40e28c53b5037601bbb43c4ff5f348507",
+      "byte_size": 515,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    }
+  ]
+}

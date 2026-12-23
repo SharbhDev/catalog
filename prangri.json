@@ -1,0 +1,118 @@
+{
+  "root_version": 1,
+  "snapshot_version": 1,
+  "timestamp_version": 1,
+  "revocation_epoch": 1,
+  "expires_utc_secs": 2000000000,
+  "root_threshold": 1,
+  "root_key_ids": ["root-1"],
+  "target_delegations": {
+    "theme": {
+      "threshold": 1,
+      "key_ids": ["themes-1"]
+    },
+    "skill": {
+      "threshold": 1,
+      "key_ids": ["skills-1"]
+    },
+    "cedar_policy_pack": {
+      "threshold": 1,
+      "key_ids": ["policies-1"]
+    }
+  },
+  "tap_id": "prangri",
+  "listings": [
+    {
+      "id": "themes/prangri",
+      "summary": "Canonical Prangri dark and light color theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "skills/prangri-display-ir",
+      "summary": "Prangri Display-IR static hygiene, contrast floor, and SBC budget audit checklist.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/airgap-default",
+      "summary": "Fail-closed Cedar policy pack for AirgapLocal egress and unsigned executable blocks.",
+      "status": "active"
+    }
+  ],
+  "manifests": [
+    {
+      "schema_version": 1,
+      "id": "themes/prangri",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "d515fbdfc376509faedc3ea0750462b9dd681b4bc937b8025fd4a86587eedd28",
+      "byte_size": 5576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/themes/prangri.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/prangri.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/prangri-display-ir",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "107c1e2de3278bcd312f4030634fa82a3c23af267923bf7f1b42697a38ce043e",
+      "byte_size": 801,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/prangri-display-ir.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-display-ir.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/airgap-default",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "e11509363c78eb2c69ea2a8f6d53ebe40e28c53b5037601bbb43c4ff5f348507",
+      "byte_size": 515,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    }
+  ]
+}

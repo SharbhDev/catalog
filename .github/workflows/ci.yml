@@ -46,28 +46,32 @@ jobs:
       - name: Build srx-hub release binary
         run: cargo build --manifest-path _hub/Cargo.toml --release --locked --bin srx-hub
 
-      - name: Verify artifact digests and byte sizes match catalog.json
+      - name: Verify artifact digests and byte sizes match catalog files
         run: |
           set -eu
-          jq -r '.manifests[] | [.id, .class, .sha256, (.byte_size | tostring)] | @tsv' catalog.json | while IFS="$(printf '\t')" read -r id class want_sha want_bytes; do
-            case "$class" in
-              theme) ext=".toml" ;;
-              skill) ext=".md" ;;
-              cedar_policy_pack) ext=".cedar" ;;
-              *) echo "Unsupported class: $class" >&2; exit 1 ;;
-            esac
-            path="${id}${ext}"
-            test -f "$path"
-            got_bytes="$(wc -c < "$path" | tr -d ' ')"
-            got_sha="$(sha256sum "$path" | awk '{print $1}')"
-            if [ "$got_bytes" != "$want_bytes" ] || [ "$got_sha" != "$want_sha" ]; then
-              echo "Mismatch for $path: got bytes=$got_bytes sha=$got_sha, want bytes=$want_bytes sha=$want_sha" >&2
-              exit 1
-            fi
-            echo "OK: $path ($got_bytes bytes)"
+          for cat_file in catalog.json shulni.json prangri.json; do
+            echo "Checking ${cat_file}"
+            test -f "$cat_file"
+            jq -r '.manifests[] | [.id, .class, .sha256, (.byte_size | tostring)] | @tsv' "$cat_file" | while IFS="$(printf '\t')" read -r id class want_sha want_bytes; do
+              case "$class" in
+                theme) ext=".toml" ;;
+                skill) ext=".md" ;;
+                cedar_policy_pack) ext=".cedar" ;;
+                *) echo "Unsupported class: $class" >&2; exit 1 ;;
+              esac
+              path="${id}${ext}"
+              test -f "$path"
+              got_bytes="$(wc -c < "$path" | tr -d ' ')"
+              got_sha="$(sha256sum "$path" | awk '{print $1}')"
+              if [ "$got_bytes" != "$want_bytes" ] || [ "$got_sha" != "$want_sha" ]; then
+                echo "Mismatch for ${cat_file} -> ${path}: got bytes=${got_bytes} sha=${got_sha}, want bytes=${want_bytes} sha=${want_sha}" >&2
+                exit 1
+              fi
+              echo "OK: ${cat_file} -> ${path} (${got_bytes} bytes)"
+            done
           done
 
-      - name: Publish and verify snapshot with ephemeral test keys
+      - name: Publish and verify snapshots for all 6 Trinity origins
         run: |
           set -eu
           KEYS_DIR="$RUNNER_TEMP/keys"
@@ -78,11 +82,23 @@ jobs:
           for key_id in root-1 themes-1 skills-1 policies-1; do
             ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
           done
-          ./_hub/target/release/srx-hub publish --catalog ./catalog.json --keys-dir "$KEYS_DIR" --out "$DIST_DIR" --now-utc 1800000000
-          OUT="$(./_hub/target/release/srx-hub verify --snapshot "$DIST_DIR/snapshot.json" --root "$DIST_DIR/root.json" --shards-dir "$DIST_DIR/shards")"
-          echo "$OUT"
-          echo "$OUT" | grep -q "manifests=7"
-          echo "$OUT" | grep -q "shards=3"
+          for entry in \
+            "sharbh:catalog.json:hub:7:3" \
+            "sharbh:catalog.json:market:7:3" \
+            "shulni:shulni.json:hub:3:3" \
+            "shulni:shulni.json:market:3:3" \
+            "prangri:prangri.json:hub:3:3" \
+            "prangri:prangri.json:market:3:3"; do
+            IFS=':' read -r brand cat_file mode want_manifests want_shards <<EOF
+          $entry
+          EOF
+            out="${DIST_DIR}/${brand}-${mode}"
+            ./_hub/target/release/srx-hub publish --catalog "./${cat_file}" --keys-dir "$KEYS_DIR" --brand "$brand" --mode "$mode" --out "$out" --now-utc 1800000000
+            OUT="$(./_hub/target/release/srx-hub verify --snapshot "${out}/snapshot.json" --root "${out}/root.json" --shards-dir "${out}/shards")"
+            echo "${brand}-${mode}: ${OUT}"
+            echo "$OUT" | grep -q "manifests=${want_manifests}"
+            echo "$OUT" | grep -q "shards=${want_shards}"
+          done
 
       - name: Cleanup ephemeral keys
         if: always()
