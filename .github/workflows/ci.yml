@@ -1,0 +1,89 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  reuse-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Check REUSE license compliance
+        uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6
+
+  verify-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout catalog repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Checkout SharbhDev/hub verifier
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: SharbhDev/hub
+          path: _hub
+
+      - name: Install stable Rust toolchain
+        uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          workspaces: _hub
+
+      - name: Build srx-hub release binary
+        run: cargo build --manifest-path _hub/Cargo.toml --release --locked --bin srx-hub
+
+      - name: Verify artifact digests and byte sizes match catalog.json
+        run: |
+          set -eu
+          jq -r '.manifests[] | [.id, .class, .sha256, (.byte_size | tostring)] | @tsv' catalog.json | while IFS="$(printf '\t')" read -r id class want_sha want_bytes; do
+            case "$class" in
+              theme) ext=".toml" ;;
+              skill) ext=".md" ;;
+              cedar_policy_pack) ext=".cedar" ;;
+              *) echo "Unsupported class: $class" >&2; exit 1 ;;
+            esac
+            path="${id}${ext}"
+            test -f "$path"
+            got_bytes="$(wc -c < "$path" | tr -d ' ')"
+            got_sha="$(sha256sum "$path" | awk '{print $1}')"
+            if [ "$got_bytes" != "$want_bytes" ] || [ "$got_sha" != "$want_sha" ]; then
+              echo "Mismatch for $path: got bytes=$got_bytes sha=$got_sha, want bytes=$want_bytes sha=$want_sha" >&2
+              exit 1
+            fi
+            echo "OK: $path ($got_bytes bytes)"
+          done
+
+      - name: Publish and verify snapshot with ephemeral test keys
+        run: |
+          set -eu
+          KEYS_DIR="$RUNNER_TEMP/keys"
+          DIST_DIR="$RUNNER_TEMP/dist"
+          rm -rf "$KEYS_DIR" "$DIST_DIR"
+          mkdir -p "$KEYS_DIR"
+          chmod 700 "$KEYS_DIR"
+          for key_id in root-1 themes-1 skills-1 policies-1; do
+            ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
+          done
+          ./_hub/target/release/srx-hub publish --catalog ./catalog.json --keys-dir "$KEYS_DIR" --out "$DIST_DIR" --now-utc 1800000000
+          OUT="$(./_hub/target/release/srx-hub verify --snapshot "$DIST_DIR/snapshot.json" --root "$DIST_DIR/root.json" --shards-dir "$DIST_DIR/shards")"
+          echo "$OUT"
+          echo "$OUT" | grep -q "manifests=7"
+          echo "$OUT" | grep -q "shards=3"
+
+      - name: Cleanup ephemeral keys
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/keys" "$RUNNER_TEMP/dist"

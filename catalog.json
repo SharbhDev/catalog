@@ -1,0 +1,238 @@
+{
+  "root_version": 1,
+  "snapshot_version": 1,
+  "timestamp_version": 1,
+  "revocation_epoch": 1,
+  "expires_utc_secs": 2000000000,
+  "root_threshold": 1,
+  "root_key_ids": ["root-1"],
+  "target_delegations": {
+    "theme": {
+      "threshold": 1,
+      "key_ids": ["themes-1"]
+    },
+    "skill": {
+      "threshold": 1,
+      "key_ids": ["skills-1"]
+    },
+    "cedar_policy_pack": {
+      "threshold": 1,
+      "key_ids": ["policies-1"]
+    }
+  },
+  "tap_id": "hub",
+  "listings": [
+    {
+      "id": "themes/sharbh",
+      "summary": "Default Sharbh dark and light color theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/aranya",
+      "summary": "Aranya forest-toned Sharbh dark and light theme pair.",
+      "status": "active"
+    },
+    {
+      "id": "themes/contrast",
+      "summary": "High-contrast accessible Sharbh dark and light theme pair.",
+      "status": "active"
+    },
+    {
+      "id": "skills/ste100-check",
+      "summary": "ASD-STE100 Issue 9 technical writing review checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/atomic-worktree",
+      "summary": "Dedicated Git worktree atomic DCO and SSH-signed commit steps.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/airgap-default",
+      "summary": "Fail-closed Cedar policy pack for AirgapLocal egress and unsigned executable blocks.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/enterprise-mdm",
+      "summary": "Enterprise MDM Cedar policy pack blocking UserPinned weights and enforcing SignedManifest.",
+      "status": "active"
+    }
+  ],
+  "manifests": [
+    {
+      "schema_version": 1,
+      "id": "themes/sharbh",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "a9d134444d17dc09d4864e0241060f60f7c709af98ee955f584e5630a6ba3a56",
+      "byte_size": 5563,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/sharbh.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/sharbh.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/aranya",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "84c3a9c6692891abeb77d16062c83c6ae81b042fc2f04fa0f2448bba87cf8978",
+      "byte_size": 5563,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/aranya.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/aranya.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/contrast",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "b3c2b6fb035906daad9ac44a2c849d6b2edbfcad89b1a12c81cf975a9baeb914",
+      "byte_size": 5512,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/contrast.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/contrast.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/ste100-check",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "3cc587e36ffc527bdf53b7c0e229a02e9d23a953256b082a41b025b513e14e4b",
+      "byte_size": 809,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/skills/ste100-check.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/ste100-check.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/atomic-worktree",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "be28bf2c39954cc44ae916d1a8e8a34ba16325aa180fd23ceba09afa5f7640bf",
+      "byte_size": 883,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/skills/atomic-worktree.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/atomic-worktree.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/airgap-default",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "e11509363c78eb2c69ea2a8f6d53ebe40e28c53b5037601bbb43c4ff5f348507",
+      "byte_size": 515,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/enterprise-mdm",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "995f10a1edb686cfa8631c693c9877acd81c3941723aee120a2bab6e9a27ec91",
+      "byte_size": 834,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/policies-cedar/enterprise-mdm.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/enterprise-mdm.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    }
+  ]
+}

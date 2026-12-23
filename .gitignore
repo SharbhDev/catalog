@@ -1,0 +1,4 @@
+/dist/
+/keys/
+*.key
+.DS_Store
