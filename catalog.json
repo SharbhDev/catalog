@@ -1,27 +1,37 @@
 {
   "root_version": 1,
-  "snapshot_version": 1,
-  "timestamp_version": 1,
+  "snapshot_version": 2,
+  "timestamp_version": 2,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
-  "root_key_ids": ["root-1"],
+  "root_key_ids": [
+    "root-1"
+  ],
   "target_delegations": {
     "theme": {
       "threshold": 1,
-      "key_ids": ["themes-1"]
+      "key_ids": [
+        "themes-1"
+      ]
     },
     "skill": {
       "threshold": 1,
-      "key_ids": ["skills-1"]
+      "key_ids": [
+        "skills-1"
+      ]
     },
     "cedar_policy_pack": {
       "threshold": 1,
-      "key_ids": ["policies-1"]
+      "key_ids": [
+        "policies-1"
+      ]
     },
     "eval_smoke_suite": {
       "threshold": 1,
-      "key_ids": ["evals-1"]
+      "key_ids": [
+        "evals-1"
+      ]
     }
   },
   "tap_id": "hub",
@@ -354,8 +364,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "3cc587e36ffc527bdf53b7c0e229a02e9d23a953256b082a41b025b513e14e4b",
-      "byte_size": 809,
+      "sha256": "6a6f8ee2910c013cd05009713ca923b3b89a45cf4b06cb5b2009496e38401a7d",
+      "byte_size": 956,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [
@@ -379,8 +389,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "be28bf2c39954cc44ae916d1a8e8a34ba16325aa180fd23ceba09afa5f7640bf",
-      "byte_size": 883,
+      "sha256": "e1bd8ee7ed233ff71bbfb44cb2045dd765bca05bae7a27127d922a3c1870bc1d",
+      "byte_size": 1035,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [
@@ -479,8 +489,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "c14d84c069867eb485342b759c88856903bc6352300327a12d97c431b0125368",
-      "byte_size": 972,
+      "sha256": "37d855b4198d7a21fb8be69fb5521e9288539ec388b440ad6a5da55c7036684d",
+      "byte_size": 1117,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [
@@ -504,8 +514,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "b2f7138948fecf4357fd378c5f2266bc554d3638b7b95b0307c62a80505698e1",
-      "byte_size": 920,
+      "sha256": "663aabf7b85c7deedec8fcbef82891e379a0132391e0ba81699b55fe1d1c8ff2",
+      "byte_size": 1060,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [
@@ -529,8 +539,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "65ee9de7c6f16355e1aa217a5f2f8c8dd631b57208037486457ed2e06a17cc31",
-      "byte_size": 793,
+      "sha256": "2e039f1dea6e2fd61cd27264bf2c1def4efab0d16f7dc8f6727ea0a862515af9",
+      "byte_size": 942,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [

@@ -1,3 +1,9 @@
+---
+name: shulni-wasi-sandbox
+description: Verify Shulni WASI 0.3 plugin sandboxes block ambient environment access.
+version: 0.0.1
+---
+
 # Shulni WASI 0.3 Sandbox Check
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

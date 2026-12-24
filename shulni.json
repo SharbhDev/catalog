@@ -1,27 +1,37 @@
 {
   "root_version": 1,
-  "snapshot_version": 1,
-  "timestamp_version": 1,
+  "snapshot_version": 2,
+  "timestamp_version": 2,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
-  "root_key_ids": ["root-1"],
+  "root_key_ids": [
+    "root-1"
+  ],
   "target_delegations": {
     "theme": {
       "threshold": 1,
-      "key_ids": ["themes-1"]
+      "key_ids": [
+        "themes-1"
+      ]
     },
     "skill": {
       "threshold": 1,
-      "key_ids": ["skills-1"]
+      "key_ids": [
+        "skills-1"
+      ]
     },
     "cedar_policy_pack": {
       "threshold": 1,
-      "key_ids": ["policies-1"]
+      "key_ids": [
+        "policies-1"
+      ]
     },
     "eval_smoke_suite": {
       "threshold": 1,
-      "key_ids": ["evals-1"]
+      "key_ids": [
+        "evals-1"
+      ]
     }
   },
   "tap_id": "shulni",
@@ -109,8 +119,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "18fa602229d4a988ca9903892c39ab6e1dde8a3bf4264de7d69fc120f265df56",
-      "byte_size": 810,
+      "sha256": "790e8011f52183a684e570662b897f0b8e1b808ed74dadb5c2a1b505e9275c05",
+      "byte_size": 962,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [
@@ -234,8 +244,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "ea8f7f3d10cd68be352c1890a9ac84e0d29265364cc324ec6df1099ad66c7f9b",
-      "byte_size": 708,
+      "sha256": "80ee63774ce91e4b3f8742515155bb3700090336cd43b4616c6ce604514ae8fa",
+      "byte_size": 857,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [
@@ -259,8 +269,8 @@
       "class": "skill",
       "version": "0.0.1",
       "license_spdx": "Apache-2.0",
-      "sha256": "8bbc8861788920efba83683fb0ba32e8a6c6b2e32cac32021917624c5716bc99",
-      "byte_size": 753,
+      "sha256": "089951116a1ef33f6dc3fc70b26e635c7239add8f3e97ed99010c8b684e33c31",
+      "byte_size": 890,
       "chunk_size": 0,
       "chunk_sha256s": [],
       "mirrors": [

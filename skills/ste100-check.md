@@ -1,3 +1,9 @@
+---
+name: ste100-check
+description: Check technical writing against ASD-STE100 Issue 9 sentence length and active-voice rules.
+version: 0.0.1
+---
+
 # ASD-STE100 Issue 9 Technical Writing Check
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

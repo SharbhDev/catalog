@@ -1,3 +1,9 @@
+---
+name: shulni-effect-audit
+description: Audit Shulni effect signatures and arena allocation bounds across exported functions.
+version: 0.0.1
+---
+
 # Shulni Effect and Arena Audit
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

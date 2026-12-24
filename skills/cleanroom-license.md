@@ -1,3 +1,9 @@
+---
+name: cleanroom-license
+description: Check Apache-2.0 DCO compliance and enforce the permissive Cargo license allowlist.
+version: 0.0.1
+---
+
 # Clean-Room License Allowlist Check
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

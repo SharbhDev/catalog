@@ -1,3 +1,9 @@
+---
+name: prangri-display-ir
+description: Audit Prangri Display-IR rendering code for pure Rust invariants and zero JavaScript.
+version: 0.0.1
+---
+
 # Prangri Display-IR Audit Checklist
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

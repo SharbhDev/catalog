@@ -1,3 +1,9 @@
+---
+name: zero-js-audit
+description: Audit static web output for zero JavaScript, zero WASM, and strict CSP compliance.
+version: 0.0.1
+---
+
 # Zero-JS Static Web Audit
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

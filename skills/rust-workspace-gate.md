@@ -1,3 +1,9 @@
+---
+name: rust-workspace-gate
+description: Validate stable Rust Edition 2024 formatting, clippy lints, and workspace test gates.
+version: 0.0.1
+---
+
 # Rust Workspace Gate Check
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

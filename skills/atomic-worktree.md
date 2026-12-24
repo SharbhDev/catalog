@@ -1,3 +1,9 @@
+---
+name: atomic-worktree
+description: Create a dedicated Git worktree, sign atomic commits, rebase, push, and remove the worktree.
+version: 0.0.1
+---
+
 # Dedicated Git Worktree Atomic Commit
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

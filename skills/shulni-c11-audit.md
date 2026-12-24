@@ -1,3 +1,9 @@
+---
+name: shulni-c11-audit
+description: Audit Shulni ISO C11 code generation for strict standards compliance and Track A isolation.
+version: 0.0.1
+---
+
 # Shulni ISO C11 Audit Checklist
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

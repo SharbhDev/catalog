@@ -1,3 +1,9 @@
+---
+name: prangri-strangler-seam
+description: Verify tickless idle loops and StranglerSeam isolation in Prangri hosts.
+version: 0.0.1
+---
+
 # Prangri StranglerSeam Check
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)

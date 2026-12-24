@@ -1,3 +1,9 @@
+---
+name: prangri-cvd-proof
+description: Verify Prangri dark and light theme contrast ratios across CVD palettes.
+version: 0.0.1
+---
+
 # Prangri CVD Contrast Proof Check
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)
