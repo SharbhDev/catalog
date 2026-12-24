@@ -9,7 +9,7 @@ path = [
   "REUSE.toml", "LICENSES/**", "VERSION", ".gitignore",
   "README.md", "SECURITY.md", "NOTICE", "DCO", "TRADEMARKS.md", "LICENSE",
   "catalog.json", "shulni.json", "prangri.json", "themes/**", "skills/**", "policies-cedar/**", "evals-smoke/**",
-  ".github/**"
+  ".github/**", ".srx/**"
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Sarvex Jatasra <sarvex.jatasra@gmail.com>"
