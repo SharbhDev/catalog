@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/sharbh-tuf-rollback-smoke",
+  "brand": "sharbh",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for TUF snapshot/CRL rollback defense, symlink cache rejection, and srx hub inspect.",
+  "cases": [
+    {
+      "id": "tuf-snapshot-rollback-deny",
+      "rule": "new_snapshot_version < client_snapshot_version",
+      "sample": "srx hub verify --snapshot old-v3.json --state v4-state.json",
+      "expected": "deny_rollback"
+    },
+    {
+      "id": "hub-cache-symlink-reject",
+      "rule": "symlink_metadata.is_symlink == true",
+      "sample": "state/hub/taps/prangri/snapshot.json",
+      "expected": "reject"
+    },
+    {
+      "id": "hub-inspect-json-output",
+      "rule": "coordinate != empty && sha256_len == 64",
+      "sample": "srx hub inspect --brand shulni --id skills/ste100-check --json",
+      "expected": "pass"
+    }
+  ]
+}

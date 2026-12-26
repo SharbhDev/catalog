@@ -1,7 +1,7 @@
 {
   "root_version": 1,
-  "snapshot_version": 4,
-  "timestamp_version": 4,
+  "snapshot_version": 5,
+  "timestamp_version": 5,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
@@ -139,6 +139,41 @@
     {
       "id": "evals-smoke/shulni-abi-smoke",
       "summary": "Public smoke checks for strict ISO C11 compilation, fixed-width FFI structs, and Track A isolation.",
+      "status": "active"
+    },
+    {
+      "id": "skills/tuf-key-rotation",
+      "summary": "Offline TUF root rotation, delegated key isolation, CRL epoch bumps, and rollback defense checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/sbom-spdx-algebra",
+      "summary": "Strict SPDX boolean algebra (AND = max, OR = min) and permissive allowlist audit checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/shulni-arena-budget",
+      "summary": "Linear arena byte cap, zero-GC peak RSS, and deterministic deallocation checklist for .sn modules.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/tuf-rollback-guard",
+      "summary": "Cedar policy pack blocking TUF metadata version downgrades and expired envelopes.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/spdx-permissive-only",
+      "summary": "Cedar policy pack allowing only strictly allowlisted permissive SPDX licenses.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/shulni-no-ambient-io",
+      "summary": "Cedar policy pack blocking ambient OS I/O inside capability-restricted Shulni modules.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/shulni-arena-smoke",
+      "summary": "Public smoke checks for linear arena byte caps, zero-GC heap isolation, and deterministic .sn teardown.",
       "status": "active"
     }
   ],
@@ -661,6 +696,181 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-abi-smoke.json",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/tuf-key-rotation",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "8490c11f3556a64a2bcf5847ab770c2dd8bb6ff031108e97bc88ec4c6b086076",
+      "byte_size": 961,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/tuf-key-rotation.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/tuf-key-rotation.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/sbom-spdx-algebra",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "fff0380fd3d1cf9676eb35c022722280748dd996a9bcd69e46ed245ddb403aee",
+      "byte_size": 1019,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/sbom-spdx-algebra.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/sbom-spdx-algebra.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/shulni-arena-budget",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "1052d5823899aa7985a29894166dd52d6bac5ae50d11707242b68002ae4745eb",
+      "byte_size": 895,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/shulni-arena-budget.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-arena-budget.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/tuf-rollback-guard",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "639a2ca017ba058f2d7396751fadee00f979c53035c1ab48ca7a4677b16a4974",
+      "byte_size": 689,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/tuf-rollback-guard.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/tuf-rollback-guard.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/spdx-permissive-only",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "c7e64c29186d33b1798a91741e5eff31c4e391819007f5bdc229b43d03472a63",
+      "byte_size": 556,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/spdx-permissive-only.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/spdx-permissive-only.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/shulni-no-ambient-io",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "52c2bbbe593929f3d4f18dff3119d5aaa7ff083584e88ee854a6b2b75db715dd",
+      "byte_size": 609,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/shulni-no-ambient-io.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/shulni-no-ambient-io.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/shulni-arena-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "fc22d1c7c05d1cf3f672b2a34460a99251c985c9b64faf9730f41166f9c83445",
+      "byte_size": 795,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/evals-smoke/shulni-arena-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-arena-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

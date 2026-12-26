@@ -1,7 +1,7 @@
 {
   "root_version": 1,
-  "snapshot_version": 4,
-  "timestamp_version": 4,
+  "snapshot_version": 5,
+  "timestamp_version": 5,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
@@ -144,6 +144,41 @@
     {
       "id": "evals-smoke/prangri-focus-smoke",
       "summary": "Public smoke checks for focus-ring contrast floors, zero-JS keyboard order, and 0 Hz idle redraws.",
+      "status": "active"
+    },
+    {
+      "id": "skills/tuf-key-rotation",
+      "summary": "Offline TUF root rotation, delegated key isolation, CRL epoch bumps, and rollback defense checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/sbom-spdx-algebra",
+      "summary": "Strict SPDX boolean algebra (AND = max, OR = min) and permissive allowlist audit checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/prangri-font-budget",
+      "summary": "Self-hosted WOFF 1.0 subset budget (<= 1.5 MiB), font-src self CSP, and glyph coverage checklist.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/tuf-rollback-guard",
+      "summary": "Cedar policy pack blocking TUF metadata version downgrades and expired envelopes.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/spdx-permissive-only",
+      "summary": "Cedar policy pack allowing only strictly allowlisted permissive SPDX licenses.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/prangri-motion-reduced",
+      "summary": "Cedar policy pack disabling non-essential motion on reduced-motion and e-ink displays.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/prangri-font-budget-smoke",
+      "summary": "Public smoke checks for self-hosted WOFF 1.0 budgets, font-src self CSP, and zero external font requests.",
       "status": "active"
     }
   ],
@@ -691,6 +726,181 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-focus-smoke.json",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/tuf-key-rotation",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "8490c11f3556a64a2bcf5847ab770c2dd8bb6ff031108e97bc88ec4c6b086076",
+      "byte_size": 961,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/tuf-key-rotation.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/tuf-key-rotation.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/sbom-spdx-algebra",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "fff0380fd3d1cf9676eb35c022722280748dd996a9bcd69e46ed245ddb403aee",
+      "byte_size": 1019,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/sbom-spdx-algebra.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/sbom-spdx-algebra.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/prangri-font-budget",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "7e95a74cdfb493c2a515770aa93e9bfadbeda3301b8163affcd70b34e6d8f9ea",
+      "byte_size": 889,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/prangri-font-budget.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-font-budget.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/tuf-rollback-guard",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "639a2ca017ba058f2d7396751fadee00f979c53035c1ab48ca7a4677b16a4974",
+      "byte_size": 689,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/tuf-rollback-guard.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/tuf-rollback-guard.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/spdx-permissive-only",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "c7e64c29186d33b1798a91741e5eff31c4e391819007f5bdc229b43d03472a63",
+      "byte_size": 556,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/spdx-permissive-only.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/spdx-permissive-only.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/prangri-motion-reduced",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "dd10999cdc025617eec89d0d27e526945249aa99a06b234baf47d5f29826cb52",
+      "byte_size": 549,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/prangri-motion-reduced.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/prangri-motion-reduced.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/prangri-font-budget-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "aee3752cfbef5366f31bebf19fac4dc8617a2da3e82b9d9aad53696a0ce9017d",
+      "byte_size": 829,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/evals-smoke/prangri-font-budget-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-font-budget-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

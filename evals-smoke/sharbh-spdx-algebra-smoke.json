@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/sharbh-spdx-algebra-smoke",
+  "brand": "sharbh",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for AND=max / OR=min SPDX boolean evaluation, copyleft denial, and zero Hub exceptions.",
+  "cases": [
+    {
+      "id": "spdx-and-copyleft-deny",
+      "rule": "eval(MIT AND GPL-3.0-only) == max_restrictive",
+      "sample": "MIT AND GPL-3.0-only",
+      "expected": "deny_copyleft"
+    },
+    {
+      "id": "spdx-or-permissive-pass",
+      "rule": "eval(Apache-2.0 OR GPL-3.0-only) == min_restrictive",
+      "sample": "Apache-2.0 OR GPL-3.0-only",
+      "expected": "pass"
+    },
+    {
+      "id": "spdx-no-crate-name-exception",
+      "rule": "hub_crate_name_exceptions == 0",
+      "sample": "srx-policy::hub::is_allowed_hub_spdx",
+      "expected": "pass"
+    }
+  ]
+}

@@ -14,11 +14,11 @@ Do not commit private Ed25519 signing keys to Git.
 
 | Brand | File | Tap ID | Listings | Origins |
 | :--- | :--- | :--- | :---: | :--- |
-| Sharbh | [catalog.json](catalog.json) | `hub` | 32 | `https://hub.sharbh.dev/`, `https://market.sharbh.dev/` |
-| Shulni | [shulni.json](shulni.json) | `shulni` | 21 | `https://hub.shulni.dev/`, `https://market.shulni.dev/`, `https://app.shulni.dev/` |
-| Prangri | [prangri.json](prangri.json) | `prangri` | 22 | `https://hub.prangri.dev/`, `https://market.prangri.dev/`, `https://app.prangri.dev/` |
+| Sharbh | [catalog.json](catalog.json) | `hub` | 42 | `https://hub.sharbh.dev/`, `https://market.sharbh.dev/` |
+| Shulni | [shulni.json](shulni.json) | `shulni` | 28 | `https://hub.shulni.dev/`, `https://market.shulni.dev/`, `https://app.shulni.dev/` |
+| Prangri | [prangri.json](prangri.json) | `prangri` | 29 | `https://hub.prangri.dev/`, `https://market.prangri.dev/`, `https://app.prangri.dev/` |
 
-The three catalogs publish `75` signed listings (Snapshot `v4`) from `48` first-party `Apache-2.0` artifacts (`11` themes, `19` skills, `9` Cedar policy packs, `9` smoke eval suites).
+The three catalogs publish `99` signed listings (Snapshot `v5`) from `60` first-party `Apache-2.0` artifacts (`11` themes, `23` skills, `13` Cedar policy packs, `13` smoke eval suites).
 
 ## Seeded Artifacts
 
@@ -72,6 +72,18 @@ The three catalogs publish `75` signed listings (Snapshot `v4`) from `48` first-
 | `evals-smoke/sharbh-mcp-rugpull-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/sharbh-mcp-rugpull-smoke.json](evals-smoke/sharbh-mcp-rugpull-smoke.json) |
 | `evals-smoke/shulni-abi-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/shulni-abi-smoke.json](evals-smoke/shulni-abi-smoke.json) |
 | `evals-smoke/prangri-focus-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/prangri-focus-smoke.json](evals-smoke/prangri-focus-smoke.json) |
+| `skills/tuf-key-rotation` | `skill` | `skills-1` | [skills/tuf-key-rotation.md](skills/tuf-key-rotation.md) |
+| `skills/sbom-spdx-algebra` | `skill` | `skills-1` | [skills/sbom-spdx-algebra.md](skills/sbom-spdx-algebra.md) |
+| `skills/shulni-arena-budget` | `skill` | `skills-1` | [skills/shulni-arena-budget.md](skills/shulni-arena-budget.md) |
+| `skills/prangri-font-budget` | `skill` | `skills-1` | [skills/prangri-font-budget.md](skills/prangri-font-budget.md) |
+| `policies-cedar/tuf-rollback-guard` | `cedar_policy_pack` | `policies-1` | [policies-cedar/tuf-rollback-guard.cedar](policies-cedar/tuf-rollback-guard.cedar) |
+| `policies-cedar/spdx-permissive-only` | `cedar_policy_pack` | `policies-1` | [policies-cedar/spdx-permissive-only.cedar](policies-cedar/spdx-permissive-only.cedar) |
+| `policies-cedar/shulni-no-ambient-io` | `cedar_policy_pack` | `policies-1` | [policies-cedar/shulni-no-ambient-io.cedar](policies-cedar/shulni-no-ambient-io.cedar) |
+| `policies-cedar/prangri-motion-reduced` | `cedar_policy_pack` | `policies-1` | [policies-cedar/prangri-motion-reduced.cedar](policies-cedar/prangri-motion-reduced.cedar) |
+| `evals-smoke/sharbh-tuf-rollback-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/sharbh-tuf-rollback-smoke.json](evals-smoke/sharbh-tuf-rollback-smoke.json) |
+| `evals-smoke/sharbh-spdx-algebra-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/sharbh-spdx-algebra-smoke.json](evals-smoke/sharbh-spdx-algebra-smoke.json) |
+| `evals-smoke/shulni-arena-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/shulni-arena-smoke.json](evals-smoke/shulni-arena-smoke.json) |
+| `evals-smoke/prangri-font-budget-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/prangri-font-budget-smoke.json](evals-smoke/prangri-font-budget-smoke.json) |
 
 ## Key Isolation
 

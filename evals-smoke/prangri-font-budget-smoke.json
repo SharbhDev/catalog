@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/prangri-font-budget-smoke",
+  "brand": "prangri",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for self-hosted WOFF 1.0 budgets, font-src self CSP, and zero external font requests.",
+  "cases": [
+    {
+      "id": "prangri-woff-size-budget",
+      "rule": "woff_total_bytes <= 1572864",
+      "sample": "dist/prangri-market/fonts/",
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-csp-font-src-self",
+      "rule": "csp contains \"font-src 'self'\"",
+      "sample": "dist/prangri-market/_headers",
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-no-external-font-cdn",
+      "rule": "external_font_origins == 0",
+      "sample": "dist/prangri-market/index.html",
+      "expected": "pass"
+    }
+  ]
+}

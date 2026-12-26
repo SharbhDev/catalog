@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/shulni-arena-smoke",
+  "brand": "shulni",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for linear arena byte caps, zero-GC heap isolation, and deterministic .sn teardown.",
+  "cases": [
+    {
+      "id": "shulni-arena-byte-cap",
+      "rule": "arena_peak_bytes <= arena_limit_bytes",
+      "sample": "arena/parser_region.sn",
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-zero-gc-roots",
+      "rule": "gc_root_count == 0",
+      "sample": "shulni/runtime/core.sn",
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-deterministic-teardown",
+      "rule": "live_allocations_after_exit == 0",
+      "sample": "arena/error_unwind.sn",
+      "expected": "pass"
+    }
+  ]
+}
