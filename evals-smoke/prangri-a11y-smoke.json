@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/prangri-a11y-smoke",
+  "brand": "prangri",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for Prangri contrast floors, CVD-safe palettes, and TV overscan safe areas.",
+  "cases": [
+    {
+      "id": "prangri-wcag-aaa-contrast",
+      "rule": "contrast_ratio >= 7.0",
+      "sample": "themes/contrast.toml",
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-cvd-palette-separation",
+      "rule": "cvd_min_delta_e >= 12.0",
+      "sample": "status_pass vs status_fail under deuteranopia",
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-tv-overscan-margin",
+      "rule": "tv_safe_area_margin_pct >= 5",
+      "sample": "srx-kit::tv viewport 1920x1080",
+      "expected": "pass"
+    }
+  ]
+}

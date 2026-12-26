@@ -1,7 +1,7 @@
 {
   "root_version": 1,
-  "snapshot_version": 2,
-  "timestamp_version": 2,
+  "snapshot_version": 3,
+  "timestamp_version": 3,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
@@ -84,6 +84,26 @@
     {
       "id": "evals-smoke/shulni-c11-smoke",
       "summary": "Public smoke checks for Shulni Track B strict ISO C11 flags and track isolation.",
+      "status": "active"
+    },
+    {
+      "id": "skills/trinity-multitap-sync",
+      "summary": "Multi-tap offline sync, search, and verification checklist across CLI, web, TUI, and desktop.",
+      "status": "active"
+    },
+    {
+      "id": "skills/shulni-ownership-audit",
+      "summary": "Linear ownership, borrow escape, and zero-GC arena audit checklist for .sn modules.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/trinity-tap-pin",
+      "summary": "Cedar policy pack pinning sync and install operations to official Trinity taps.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/shulni-effect-smoke",
+      "summary": "Public smoke checks for Shulni effect isolation, strict ISO C11 flags, and zero ambient I/O.",
       "status": "active"
     }
   ],
@@ -331,6 +351,106 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/signed-only-ci.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/trinity-multitap-sync",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "2ba00bec66f929241cdd6894dfb9f17d0b2a2b11d8972f3880b77b2db5419875",
+      "byte_size": 1091,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/trinity-multitap-sync.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/trinity-multitap-sync.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/shulni-ownership-audit",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "512e34ffbf3568e9845eb89c8e7d5cda39ccc4f53c9dd2231c545da663d02d4c",
+      "byte_size": 1070,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/skills/shulni-ownership-audit.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-ownership-audit.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/trinity-tap-pin",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "5eaea11eb4b64a751382cc0ffc1c7df61397ed42152b112367b1bb9b684a8ce4",
+      "byte_size": 535,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/policies-cedar/trinity-tap-pin.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/trinity-tap-pin.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/shulni-effect-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "47ac5d77b4ef2f0ad4eee6d106c000e91d3d565944a1c74968a1d5c9140c97bf",
+      "byte_size": 876,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.shulni.dev/objects/evals-smoke/shulni-effect-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-effect-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

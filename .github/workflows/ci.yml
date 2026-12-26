@@ -61,12 +61,12 @@ jobs:
             ./_hub/target/release/srx-hub keygen --keys-dir "$KEYS_DIR" --key-id "$key_id"
           done
           for entry in \
-            "sharbh:catalog.json:hub:19:4" \
-            "sharbh:catalog.json:market:19:4" \
-            "shulni:shulni.json:hub:10:4" \
-            "shulni:shulni.json:market:10:4" \
-            "prangri:prangri.json:hub:10:4" \
-            "prangri:prangri.json:market:10:4"; do
+            "sharbh:catalog.json:hub:24:4" \
+            "sharbh:catalog.json:market:24:4" \
+            "shulni:shulni.json:hub:14:4" \
+            "shulni:shulni.json:market:14:4" \
+            "prangri:prangri.json:hub:15:4" \
+            "prangri:prangri.json:market:15:4"; do
             IFS=':' read -r brand cat_file mode want_manifests want_shards <<EOF
           $entry
           EOF

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/shulni-effect-smoke",
+  "brand": "shulni",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for Shulni effect isolation, strict ISO C11 flags, and zero ambient I/O.",
+  "cases": [
+    {
+      "id": "shulni-pure-fn-no-io-effect",
+      "rule": "pure_function_effect_set == empty",
+      "sample": "fn add(a: i32, b: i32) -> i32 { a + b }",
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-track-b-c11-flags",
+      "rule": "compiler_flags_include_strict_iso_c11",
+      "sample": "-std=c11 -pedantic-errors -Werror",
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-zero-ambient-fs-access",
+      "rule": "forbid_implicit_filesystem_io_without_capability",
+      "sample": "fn read_cfg() !Fs { fs.read(\"app.toml\") }",
+      "expected": "pass"
+    }
+  ]
+}

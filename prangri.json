@@ -1,7 +1,7 @@
 {
   "root_version": 1,
-  "snapshot_version": 2,
-  "timestamp_version": 2,
+  "snapshot_version": 3,
+  "timestamp_version": 3,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
@@ -84,6 +84,31 @@
     {
       "id": "evals-smoke/prangri-ir-smoke",
       "summary": "Public smoke checks for Prangri Display-IR zero-JS static hygiene and contrast floors.",
+      "status": "active"
+    },
+    {
+      "id": "skills/trinity-multitap-sync",
+      "summary": "Multi-tap offline sync, search, and verification checklist across CLI, web, TUI, and desktop.",
+      "status": "active"
+    },
+    {
+      "id": "skills/prangri-motion-budget",
+      "summary": "Morph fidelity (F0-F4), reduced-motion, and 120 Hz frame-budget audit checklist for Display-IR surfaces.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/kiosk-readonly",
+      "summary": "Cedar policy pack enforcing read-only behavior and AirgapLocal egress on TV kiosk surfaces.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/trinity-tap-pin",
+      "summary": "Cedar policy pack pinning sync and install operations to official Trinity taps.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/prangri-a11y-smoke",
+      "summary": "Public smoke checks for Prangri contrast floors, CVD-safe palettes, and TV overscan safe areas.",
       "status": "active"
     }
   ],
@@ -331,6 +356,131 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/signed-only-ci.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/trinity-multitap-sync",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "2ba00bec66f929241cdd6894dfb9f17d0b2a2b11d8972f3880b77b2db5419875",
+      "byte_size": 1091,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/trinity-multitap-sync.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/trinity-multitap-sync.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/prangri-motion-budget",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "8e7c92bbde961907c3669eb0542bd13aa2a1cda68004f86d1acfde1dfaa0bd32",
+      "byte_size": 1085,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/prangri-motion-budget.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-motion-budget.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/kiosk-readonly",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "7bb64759474354f812546e86d95f498b989de1465e45b196e0afd9f9f056bf91",
+      "byte_size": 539,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/kiosk-readonly.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/kiosk-readonly.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/trinity-tap-pin",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "5eaea11eb4b64a751382cc0ffc1c7df61397ed42152b112367b1bb9b684a8ce4",
+      "byte_size": 535,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/trinity-tap-pin.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/trinity-tap-pin.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/prangri-a11y-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "0d02c4ebc98822dadd9619e5557e811dc774679f156e3d0ba78038eceb58a6ad",
+      "byte_size": 814,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/evals-smoke/prangri-a11y-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-a11y-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

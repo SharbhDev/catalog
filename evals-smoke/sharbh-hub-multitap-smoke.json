@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/sharbh-hub-multitap-smoke",
+  "brand": "sharbh",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for AirgapLocal defaults, --brand all CLI guards, and static shard caps.",
+  "cases": [
+    {
+      "id": "hub-sync-airgap-default",
+      "rule": "default_egress_tier == airgap_local",
+      "sample": "srx hub sync --brand all --state-dir /tmp/state",
+      "expected": "deny_airgap_local"
+    },
+    {
+      "id": "hub-sync-brand-all-dest-conflict",
+      "rule": "reject_dest_or_state_with_brand_all",
+      "sample": "srx hub sync --brand all --dest /tmp/snapshot.json",
+      "expected": "reject"
+    },
+    {
+      "id": "market-shard-gzip-and-js-cap",
+      "rule": "js_bytes == 0 && wasm_bytes == 0 && shard_gzip_bytes <= 122880",
+      "sample": "dist/sharbh-market/shards/theme-p0.json",
+      "expected": "pass"
+    }
+  ]
+}
