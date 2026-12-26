@@ -89,12 +89,12 @@ jobs:
     steps:
       - name: Dispatch catalog-updated event to SharbhDev/hub
         env:
-          HUB_DISPATCH_TOKEN: ${{ secrets.HUB_DISPATCH_TOKEN }}
+          HUB_DISPATCH_TOKEN: ${{ secrets.HUB_DISPATCH_TOKEN || secrets.TRINITY_DISPATCH_TOKEN }}
           CATALOG_SHA: ${{ github.sha }}
         run: |
           set -eu
           if [ -z "${HUB_DISPATCH_TOKEN:-}" ]; then
-            echo "::notice::HUB_DISPATCH_TOKEN is not set; SharbhDev/hub syncs on its 6-hour schedule."
+            echo "::notice::Neither HUB_DISPATCH_TOKEN nor TRINITY_DISPATCH_TOKEN is set; SharbhDev/hub syncs on its 6-hour schedule."
             exit 0
           fi
           curl -fsS -X POST \

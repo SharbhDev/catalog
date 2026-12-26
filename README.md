@@ -76,7 +76,7 @@ Each artifact class uses a separate `TUF` Targets delegation key:
 ## Automated Hub Sync
 
 `SharbhDev/hub` runs `.github/workflows/pages.yml` every six hours (`cron: "17 */6 * * *"`) to rebuild and deploy all eight Trinity origins from `SharbhDev/catalog`.
-Set an optional fine-grained PAT (`Contents: Read/Write` on `SharbhDev/hub`) as secret `HUB_DISPATCH_TOKEN` on `SharbhDev/catalog` to trigger immediate `catalog-updated` dispatch on push.
+Set either repo secret `HUB_DISPATCH_TOKEN` or `SharbhDev` org secret `TRINITY_DISPATCH_TOKEN` (`Contents: Read and write` on `SharbhDev/hub`) to trigger immediate `catalog-updated` dispatch on push.
 
 ## Local Verification with `srx-hub`
 
