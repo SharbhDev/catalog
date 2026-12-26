@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/sharbh-mcp-rugpull-smoke",
+  "brand": "sharbh",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for MCP tool digest pinning, Zone 0 startup token caps, and 0o400 CAS storage.",
+  "cases": [
+    {
+      "id": "mcp-tool-digest-drift-reject",
+      "rule": "digest_pinned && !digest_matches => ToolRugPullDetected",
+      "sample": "mcp/tool/file_edit@0.0.1",
+      "expected": "deny_rug_pull"
+    },
+    {
+      "id": "zone0-startup-token-ceiling",
+      "rule": "inline_stubs <= 8 && zone0_tokens <= 600",
+      "sample": "prompt_assembler/default_plugins",
+      "expected": "pass"
+    },
+    {
+      "id": "cas-storage-readonly-mode",
+      "rule": "file_mode == 0400 && manual_only == true",
+      "sample": "cas/plugins/skills/mcp-tool-pinning",
+      "expected": "pass"
+    }
+  ]
+}

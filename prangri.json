@@ -1,7 +1,7 @@
 {
   "root_version": 1,
-  "snapshot_version": 3,
-  "timestamp_version": 3,
+  "snapshot_version": 4,
+  "timestamp_version": 4,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
@@ -109,6 +109,41 @@
     {
       "id": "evals-smoke/prangri-a11y-smoke",
       "summary": "Public smoke checks for Prangri contrast floors, CVD-safe palettes, and TV overscan safe areas.",
+      "status": "active"
+    },
+    {
+      "id": "themes/sandhya",
+      "summary": "Sandhya dusk-toned Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/nalanda",
+      "summary": "Nalanda archival Sharbh dark and light theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "skills/prangri-focus-keyboard",
+      "summary": "Focus-ring contrast floor, zero-JS keyboard order, and TV D-pad safe navigation checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/cedar-policy-audit",
+      "summary": "Fixed O(1) Cedar policy template, fail-closed forbid, and OrgMdm precedence audit checklist.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/zero-egress-build",
+      "summary": "Cedar policy pack blocking outbound network egress during local build and test phases.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/display-ir-no-script",
+      "summary": "Cedar policy pack enforcing zero-JS, zero-WASM, and zero inline style rules on static web surfaces.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/prangri-focus-smoke",
+      "summary": "Public smoke checks for focus-ring contrast floors, zero-JS keyboard order, and 0 Hz idle redraws.",
       "status": "active"
     }
   ],
@@ -481,6 +516,181 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-a11y-smoke.json",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/sandhya",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "c542749fb476637d61edbd4933b8bb6fcc6b7b32835842ee79bf8da6ead32535",
+      "byte_size": 5576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/themes/sandhya.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/sandhya.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/nalanda",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "b77fe4492cc8dc03057624b712115f34f2ff230432e46d85cb40a67ad2f47a55",
+      "byte_size": 5576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/themes/nalanda.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/nalanda.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/prangri-focus-keyboard",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "55829c20f855e0ac32d123c97d1e4fc7435ee3c4d6f5d8f5212fc91385240b51",
+      "byte_size": 959,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/prangri-focus-keyboard.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-focus-keyboard.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/cedar-policy-audit",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "04e861eb6dba858c700699ee1c26fbb296506b2614b0537332e47238a8cc608f",
+      "byte_size": 976,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/skills/cedar-policy-audit.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/cedar-policy-audit.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/zero-egress-build",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "a583c5c5d101e800850c3e13fbf91014d0faf94105c5082b6ad26a9e184ba3ff",
+      "byte_size": 556,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/zero-egress-build.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/zero-egress-build.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/display-ir-no-script",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "44a63618bcb4d5e02314f6cfad44e4638b3a6ac18b741daa05a2633b2033f2f6",
+      "byte_size": 639,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/policies-cedar/display-ir-no-script.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/display-ir-no-script.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/prangri-focus-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "813e2ead2661673f1cf2f5bdfde3bc41beb4e45e1886242d3dc0663b260f7afe",
+      "byte_size": 853,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.prangri.dev/objects/evals-smoke/prangri-focus-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-focus-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

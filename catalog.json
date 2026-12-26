@@ -1,7 +1,7 @@
 {
   "root_version": 1,
-  "snapshot_version": 3,
-  "timestamp_version": 3,
+  "snapshot_version": 4,
+  "timestamp_version": 4,
   "revocation_epoch": 1,
   "expires_utc_secs": 2000000000,
   "root_threshold": 1,
@@ -154,6 +154,46 @@
     {
       "id": "evals-smoke/sharbh-hub-multitap-smoke",
       "summary": "Public smoke checks for AirgapLocal defaults, --brand all CLI guards, and static shard caps.",
+      "status": "active"
+    },
+    {
+      "id": "themes/shulni",
+      "summary": "Canonical Shulni dark and light color theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "themes/prangri",
+      "summary": "Canonical Prangri dark and light color theme pair (TOML tokens).",
+      "status": "active"
+    },
+    {
+      "id": "skills/mcp-tool-pinning",
+      "summary": "MCP tool digest pinning, rug-pull drift detection, manual_only defaults, and 0o400 CAS checklist.",
+      "status": "active"
+    },
+    {
+      "id": "skills/cedar-policy-audit",
+      "summary": "Fixed O(1) Cedar policy template, fail-closed forbid, and OrgMdm precedence audit checklist.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/mcp-readonly-tools",
+      "summary": "Cedar policy pack enforcing read-only MCP tool defaults and pinned digest verification.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/zero-egress-build",
+      "summary": "Cedar policy pack blocking outbound network egress during local build and test phases.",
+      "status": "active"
+    },
+    {
+      "id": "policies-cedar/display-ir-no-script",
+      "summary": "Cedar policy pack enforcing zero-JS, zero-WASM, and zero inline style rules on static web surfaces.",
+      "status": "active"
+    },
+    {
+      "id": "evals-smoke/sharbh-mcp-rugpull-smoke",
+      "summary": "Public smoke checks for MCP tool digest pinning, Zone 0 startup token caps, and 0o400 CAS storage.",
       "status": "active"
     }
   ],
@@ -751,6 +791,206 @@
         },
         {
           "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/sharbh-hub-multitap-smoke.json",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/shulni",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "2aca907ced04bd2ae1a2b8912874a8b900f984c6059ffd47cd24867808c9e9ff",
+      "byte_size": 5658,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/shulni.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shulni.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "themes/prangri",
+      "class": "theme",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "d515fbdfc376509faedc3ea0750462b9dd681b4bc937b8025fd4a86587eedd28",
+      "byte_size": 5576,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/themes/prangri.toml",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/prangri.toml",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/mcp-tool-pinning",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "3d62f1c1621c65bb6345d160b0ea14963fd4b9ed20c1b94cc5b8265225492faa",
+      "byte_size": 974,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/skills/mcp-tool-pinning.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/mcp-tool-pinning.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "skills/cedar-policy-audit",
+      "class": "skill",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "04e861eb6dba858c700699ee1c26fbb296506b2614b0537332e47238a8cc608f",
+      "byte_size": 976,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/skills/cedar-policy-audit.md",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/cedar-policy-audit.md",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/mcp-readonly-tools",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "c01673192ff43915fb5264c27bcc70e49e18d39520ede5b2adcd114948afb96f",
+      "byte_size": 618,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/policies-cedar/mcp-readonly-tools.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/mcp-readonly-tools.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/zero-egress-build",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "a583c5c5d101e800850c3e13fbf91014d0faf94105c5082b6ad26a9e184ba3ff",
+      "byte_size": 556,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/policies-cedar/zero-egress-build.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/zero-egress-build.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "policies-cedar/display-ir-no-script",
+      "class": "cedar_policy_pack",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "44a63618bcb4d5e02314f6cfad44e4638b3a6ac18b741daa05a2633b2033f2f6",
+      "byte_size": 639,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/policies-cedar/display-ir-no-script.cedar",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/display-ir-no-script.cedar",
+          "commit_oid": null,
+          "provider": "github"
+        }
+      ],
+      "canonical_chat_template": null,
+      "is_blind_holdout": false
+    },
+    {
+      "schema_version": 1,
+      "id": "evals-smoke/sharbh-mcp-rugpull-smoke",
+      "class": "eval_smoke_suite",
+      "version": "0.0.1",
+      "license_spdx": "Apache-2.0",
+      "sha256": "a36faa235212e9cd2c158cbb89f665bcb8f4bf5bacbed4b40ef037fd8242567c",
+      "byte_size": 889,
+      "chunk_size": 0,
+      "chunk_sha256s": [],
+      "mirrors": [
+        {
+          "url": "https://hub.sharbh.dev/objects/evals-smoke/sharbh-mcp-rugpull-smoke.json",
+          "commit_oid": null,
+          "provider": "r2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/sharbh-mcp-rugpull-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

@@ -14,11 +14,11 @@ Do not commit private Ed25519 signing keys to Git.
 
 | Brand | File | Tap ID | Listings | Origins |
 | :--- | :--- | :--- | :---: | :--- |
-| Sharbh | [catalog.json](catalog.json) | `hub` | 24 | `https://hub.sharbh.dev/`, `https://market.sharbh.dev/` |
-| Shulni | [shulni.json](shulni.json) | `shulni` | 14 | `https://hub.shulni.dev/`, `https://market.shulni.dev/`, `https://app.shulni.dev/` |
-| Prangri | [prangri.json](prangri.json) | `prangri` | 15 | `https://hub.prangri.dev/`, `https://market.prangri.dev/`, `https://app.prangri.dev/` |
+| Sharbh | [catalog.json](catalog.json) | `hub` | 32 | `https://hub.sharbh.dev/`, `https://market.sharbh.dev/` |
+| Shulni | [shulni.json](shulni.json) | `shulni` | 21 | `https://hub.shulni.dev/`, `https://market.shulni.dev/`, `https://app.shulni.dev/` |
+| Prangri | [prangri.json](prangri.json) | `prangri` | 22 | `https://hub.prangri.dev/`, `https://market.prangri.dev/`, `https://app.prangri.dev/` |
 
-The three catalogs publish `53` signed listings from `38` first-party `Apache-2.0` artifacts (`11` themes, `15` skills, `6` Cedar policy packs, `6` smoke eval suites).
+The three catalogs publish `75` signed listings (Snapshot `v4`) from `48` first-party `Apache-2.0` artifacts (`11` themes, `19` skills, `9` Cedar policy packs, `9` smoke eval suites).
 
 ## Seeded Artifacts
 
@@ -62,6 +62,16 @@ The three catalogs publish `53` signed listings from `38` first-party `Apache-2.
 | `evals-smoke/sharbh-hub-multitap-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/sharbh-hub-multitap-smoke.json](evals-smoke/sharbh-hub-multitap-smoke.json) |
 | `evals-smoke/shulni-effect-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/shulni-effect-smoke.json](evals-smoke/shulni-effect-smoke.json) |
 | `evals-smoke/prangri-a11y-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/prangri-a11y-smoke.json](evals-smoke/prangri-a11y-smoke.json) |
+| `skills/mcp-tool-pinning` | `skill` | `skills-1` | [skills/mcp-tool-pinning.md](skills/mcp-tool-pinning.md) |
+| `skills/cedar-policy-audit` | `skill` | `skills-1` | [skills/cedar-policy-audit.md](skills/cedar-policy-audit.md) |
+| `skills/shulni-abi-boundary` | `skill` | `skills-1` | [skills/shulni-abi-boundary.md](skills/shulni-abi-boundary.md) |
+| `skills/prangri-focus-keyboard` | `skill` | `skills-1` | [skills/prangri-focus-keyboard.md](skills/prangri-focus-keyboard.md) |
+| `policies-cedar/mcp-readonly-tools` | `cedar_policy_pack` | `policies-1` | [policies-cedar/mcp-readonly-tools.cedar](policies-cedar/mcp-readonly-tools.cedar) |
+| `policies-cedar/zero-egress-build` | `cedar_policy_pack` | `policies-1` | [policies-cedar/zero-egress-build.cedar](policies-cedar/zero-egress-build.cedar) |
+| `policies-cedar/display-ir-no-script` | `cedar_policy_pack` | `policies-1` | [policies-cedar/display-ir-no-script.cedar](policies-cedar/display-ir-no-script.cedar) |
+| `evals-smoke/sharbh-mcp-rugpull-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/sharbh-mcp-rugpull-smoke.json](evals-smoke/sharbh-mcp-rugpull-smoke.json) |
+| `evals-smoke/shulni-abi-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/shulni-abi-smoke.json](evals-smoke/shulni-abi-smoke.json) |
+| `evals-smoke/prangri-focus-smoke` | `eval_smoke_suite` | `evals-1` | [evals-smoke/prangri-focus-smoke.json](evals-smoke/prangri-focus-smoke.json) |
 
 ## Key Isolation
 

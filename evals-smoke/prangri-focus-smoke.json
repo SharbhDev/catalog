@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/prangri-focus-smoke",
+  "brand": "prangri",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for focus-ring contrast floors, zero-JS keyboard order, and 0 Hz idle redraws.",
+  "cases": [
+    {
+      "id": "prangri-focus-ring-contrast",
+      "rule": "focus_ring_contrast_ratio >= 3.0",
+      "sample": "themes/prangri.toml#focus_ring",
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-keyboard-dpad-order",
+      "rule": "js_bytes == 0 && focus_traps == 0",
+      "sample": "dist/prangri-market/index.html",
+      "expected": "pass"
+    },
+    {
+      "id": "prangri-idle-zero-hz",
+      "rule": "idle_redraw_hz == 0 && prefers_reduced_motion_honored == true",
+      "sample": "display-ir/surface_idle",
+      "expected": "pass"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "evals-smoke/shulni-abi-smoke",
+  "brand": "shulni",
+  "license_spdx": "Apache-2.0",
+  "is_blind_holdout": false,
+  "description": "Public smoke checks for strict ISO C11 compilation, fixed-width FFI structs, and Track A isolation.",
+  "cases": [
+    {
+      "id": "shulni-c11-strict-flags",
+      "rule": "compiler_flags contains [-std=c11, -pedantic-errors, -Werror]",
+      "sample": "shulni/crates/srx-sn/emit_c11",
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-ffi-fixed-width-ints",
+      "rule": "all_abi_fields_fixed_width == true",
+      "sample": "abi/frame_header.sn",
+      "expected": "pass"
+    },
+    {
+      "id": "shulni-track-a-zero-edge",
+      "rule": "track_a_depends_on_shulni == false",
+      "sample": "sharbh/Cargo.toml",
+      "expected": "pass"
+    }
+  ]
+}
